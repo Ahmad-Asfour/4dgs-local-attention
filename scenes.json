@@ -1,0 +1,169 @@
+{
+  "as": {
+    "folder": "as_novel_view",
+    "n": 846,
+    "size": [
+      480,
+      270
+    ],
+    "main": "eafe0ece41ccc9aca0c1d5b8325348ae40b37aff73c1d4e85324b2abaa78bafe",
+    "masks": "73f458f372271cd0f76d3299431448608f93dcad1345087ba540a5aff3a55af8",
+    "dataset": "NeRF-DS"
+  },
+  "basin": {
+    "folder": "basin_novel_view",
+    "n": 668,
+    "size": [
+      480,
+      270
+    ],
+    "main": "bcf816d8dfecaee65ac0abb5530877d40572b1c3b5df8549c4f691fdc0eab5b9",
+    "masks": "7026f35dc3002cbe146a0328a6ee555a713ce2aad72f8a0e987de5418e0430ff",
+    "dataset": "NeRF-DS"
+  },
+  "bell": {
+    "folder": "bell_novel_view",
+    "n": 881,
+    "size": [
+      480,
+      270
+    ],
+    "main": "36c49beff5ddfd8bf0decb9ffedcdcecf1c8ebb5e97f509522580a88a55a04a2",
+    "masks": "1d48055c4340adfd607588d401ce6df6ec343dd3d7ad789567e6511459996bfa",
+    "dataset": "NeRF-DS"
+  },
+  "cup": {
+    "folder": "cup_novel_view",
+    "n": 807,
+    "size": [
+      480,
+      270
+    ],
+    "main": "2f2554a6089e179af8afe6c631f7a39f68dff351942fc2c7dd990b730f5d3c40",
+    "masks": "e7c0d2c20f00dc3c2bb96eb7d8af0ec1d8ca5704de365ce41efd191885f02f7a",
+    "dataset": "NeRF-DS"
+  },
+  "plate": {
+    "folder": "plate_novel_view",
+    "n": 424,
+    "size": [
+      480,
+      270
+    ],
+    "main": "2f19050f5ee12094bc033e37488f26f9c62c7bd62b13c7277027bd48daf0eba8",
+    "masks": "120d7684668010a14bff69fae4b15c41f4ac80dd405826d015da423bce6a3ab2",
+    "dataset": "NeRF-DS"
+  },
+  "press": {
+    "folder": "press_novel_view",
+    "n": 487,
+    "size": [
+      480,
+      270
+    ],
+    "main": "e1af86f92e2b4364fe83849b058111dfb46d5d1175832801cfb24db49a697d0e",
+    "masks": "483d12c9cf1615886a4fbb97093b99c6ab79324ce7348c7250978c5feb0d113e",
+    "dataset": "NeRF-DS"
+  },
+  "sieve": {
+    "folder": "sieve_novel_view",
+    "n": 584,
+    "size": [
+      480,
+      270
+    ],
+    "main": "7d0a84626975b847ee4720b4586b546bc32acf616d1b0c48f813325e3ac9ae9f",
+    "masks": "bcdbd28f1ca0a2bfe04b67dba14b492bfc437285facabb83890fb22c566a7766",
+    "dataset": "NeRF-DS"
+  },
+  "aleks-teapot": {
+    "archive_bytes": 970572003,
+    "archive_sha256": "a5467609989a9f1493701c1f50fe5af58a17e73f0a1581c5097be28397bf0d86",
+    "dataset_sha256": "e226fb5879981e89d3f9ce84e2c389b15db9c698a332a09878f65a7b5fe5d59d",
+    "folder": "interp_aleks-teapot",
+    "interior": 243,
+    "n": 244,
+    "points": 11835,
+    "size": [
+      536,
+      960
+    ],
+    "train": 244,
+    "dataset": "HyperNeRF"
+  },
+  "chickchicken": {
+    "archive_bytes": 434726448,
+    "archive_sha256": "c57cd12524e55d05fad433ec6e93ceaab42b8aaa73b3b187d45ab457b388f38f",
+    "dataset_sha256": "de1c5569b74646b9a70721246ad349316e13020e5dc0ce221e6985e91f1ac0b2",
+    "folder": "interp_chickchicken",
+    "interior": 113,
+    "n": 114,
+    "points": 17411,
+    "size": [
+      536,
+      960
+    ],
+    "train": 114,
+    "dataset": "HyperNeRF"
+  },
+  "cut-lemon": {
+    "archive_bytes": 1789273535,
+    "archive_sha256": "e70f6f4f595a50760e8a3b6c8e9703c26ecba31f2670e40cc6a4797676e418cd",
+    "dataset_sha256": "92706770e60f6d91a5775a4fcae268994e0e408ad01584c833f4441e22743e04",
+    "folder": "interp_cut-lemon",
+    "interior": 415,
+    "n": 415,
+    "points": 11575,
+    "size": [
+      960,
+      536
+    ],
+    "train": 416,
+    "dataset": "HyperNeRF"
+  },
+  "hand": {
+    "archive_bytes": 1720309420,
+    "archive_sha256": "802c954196a30ddf6065875fda4e6b4c36ff720eda457c056ef7c2df540963f3",
+    "dataset_sha256": "e3e01721317592a13c79671fd2421c98f88384bf3124144d9d9ffb350b1b6f81",
+    "folder": "interp_hand",
+    "interior": 433,
+    "n": 433,
+    "points": 20082,
+    "size": [
+      536,
+      960
+    ],
+    "train": 434,
+    "dataset": "HyperNeRF"
+  },
+  "slice-banana": {
+    "archive_bytes": 336416117,
+    "archive_sha256": "9e42fa705ae4a47eb005ac5ce00bc5c92cb8b40e8f2a983c9a530d7d4cfb1d6f",
+    "dataset_sha256": "af2f9295cfab8515045131ddc331e53c511a52437d358bd1415e7d1035f14456",
+    "folder": "interp_slice-banana",
+    "interior": 82,
+    "n": 82,
+    "points": 13842,
+    "size": [
+      536,
+      960
+    ],
+    "train": 83,
+    "dataset": "HyperNeRF"
+  },
+  "torchocolate": {
+    "archive_bytes": 601785009,
+    "archive_sha256": "466233c2a6d7c03d0ef2a2aa18b9452574129af23d6d744a01389a213095af40",
+    "dataset_sha256": "221488824bb22a511556f84ef291f0c1a42de6cfbbaf7071455514e4bf8ee2a4",
+    "folder": "interp_torchocolate",
+    "interior": 173,
+    "n": 174,
+    "points": 3460,
+    "size": [
+      536,
+      960
+    ],
+    "train": 174,
+    "dataset": "HyperNeRF"
+  }
+}
